@@ -11,3 +11,4 @@ Just a simple wiki to lay out ideas for things to add/change in the ssh_connect.
 * create a first run function that does a few checks and prompts to setup script.  Can be re-run from advanced menu
 * auto prompt to add SSH key to destination server if enabled
 * add ability to specify a custom port to connect via SSH
+* Add logging.  Specifically to log timestamps for connections made.  Also error logging.
